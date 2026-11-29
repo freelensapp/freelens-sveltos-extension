@@ -17,7 +17,7 @@ overview, a dashboard of the clusters and their add-ons, and a page per kind.
 file the build, type-check and test patterns around it, each with its reason.
 
 - **Language**: TypeScript 7.x
-- **Runtime**: Node.js >= 24.0.0, Freelens ^2.0.0 (extension API v2), the
+- **Runtime**: Node.js >= 24.0.0, Freelens ^2.1.0 (extension API v2), the
   `engines` of `package.json`
 - **Toolchain**: Node.js 24.x, yq 4.x and cosign 3.x (`mise.toml` with
   `mise.lock`; Node also in `.nvmrc`)
@@ -921,7 +921,7 @@ it with Playwright's `chromium.connectOverCDP` on the port that script opens
 Freelens and no file of its checkout; Freelens dev is the only dependency, and
 it is not in `package.json`. `playwright` is a devDependency at the version of
 Freelens's catalog. The workflow builds the extension, checks out Freelens at
-each release tag of its matrix (`v2.0.0`), applies the CRDs and the test
+each release tag of its matrix (`v2.1.0`), applies the CRDs and the test
 objects to the kind cluster (see below), starts `pnpm dev` in the Freelens
 checkout in the background under `xvfb-run`, with its output in
 a file and a fresh profile in `FREELENS_INTEGRATION_TESTING_DIR`, waits until

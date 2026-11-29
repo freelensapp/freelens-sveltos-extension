@@ -56,8 +56,9 @@ its labels and annotations.
 
 ## Requirements
 
-- Freelens 2.0.0 or a later 2.x (extension API v2). Freelens 1.8 or a later
-  1.x needs version 1.0.0, the first version of the extension.
+- Freelens 2.1.0 or a later 2.x (extension API v2). Freelens 2.0 needs version
+  2.1.0 of the extension, and Freelens 1.8 or a later 1.x version 1.0.0, the
+  first version of the extension.
 - [Sveltos](https://projectsveltos.io/main/getting_started/install/install/)
   installed in the management cluster
 
